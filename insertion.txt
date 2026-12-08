@@ -1,0 +1,31 @@
+
+import java.util.Arrays;
+
+public class Main {
+
+    public static void InsertionSort(int nums[]) {
+
+        for(int i = 1; i < nums.length; i++) {
+
+            int key = nums[i];
+            int x = i - 1;
+
+            while(x >= 0 && nums[x] > key) {
+
+                nums[x+1] = nums[x];
+                x--;
+            }
+
+            nums[x+1] = key;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        int[] nums = {64, 34, 25, 12, 22, 11, 90};
+
+        InsertionSort(nums);
+
+        System.out.println("Sorted array: " + Arrays.toString(nums));
+    }
+}
